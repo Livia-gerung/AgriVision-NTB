@@ -138,7 +138,11 @@ void main() {
     expect(messages, hasLength(2));
     expect(
       messages.first['content'],
-      allOf(contains('Sasak'), contains('Pyricularia')),
+      allOf(
+        contains('Sasak'),
+        contains('Pyricularia'),
+        contains('Keyakinan dugaan: 90 dari 100'),
+      ),
     );
   });
 
